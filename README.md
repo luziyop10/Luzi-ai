@@ -1,0 +1,2 @@
+# Luzi-ai
+belajar ai
